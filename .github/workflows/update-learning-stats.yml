@@ -24,10 +24,6 @@ jobs:
           mkdir -p repos
 
           git clone --depth 1 \
-            https://github.com/RyoheiKamo/rust-study.git \
-            repos/rust-study
-
-          git clone --depth 1 \
             https://github.com/RyoheiKamo/go-slack-bot.git \
             repos/go-slack-bot
 

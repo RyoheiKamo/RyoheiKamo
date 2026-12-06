@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 set -e
@@ -102,4 +101,3 @@ new_text = (
 
 readme.write_text(new_text)
 PY
-```
