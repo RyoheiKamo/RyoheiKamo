@@ -1,18 +1,18 @@
 # Ryohei Kamo
 
-Webアプリケーションエンジニア（PHP / Laravel 約9年）。
+Webアプリケーションエンジニア（PHP 約9年）。
 
-EC・CMS・金融・旅行・建設など幅広い業界で、Webアプリケーション・業務システム・REST API の開発に携わってきました。
-近年は要件定義・画面設計・DB設計などの上流工程も担当しています。
+Laravel・CakePHP・Zend・EC-CUBE4（Symfony）など複数のフレームワークで、EC・CMS・金融・旅行・医療・建設など幅広い業界の Webアプリケーション・業務システム・API の開発に携わってきました。
+稼働中システムの保守改修やリプレイスの経験が多く、近年は要件定義・基本設計などの上流工程や性能検証も担当しています。
 
 ## Skills
 
 | 分野 | 技術 |
 |---|---|
-| Backend | PHP / Laravel / Livewire / Symfony / Java |
-| Frontend | JavaScript / Vue.js / jQuery / React・TypeScript（個人開発） |
-| Database | MySQL / PostgreSQL / MariaDB / Redis |
-| Infra / CI | Docker / Linux / Nginx / Apache / GitHub Actions |
+| Backend | PHP / Laravel / CakePHP / Zend / EC-CUBE4（Symfony）/ WordPress |
+| Frontend | JavaScript / jQuery / Vue.js / Livewire / React・TypeScript（個人開発） |
+| Database | MariaDB / MySQL / PostgreSQL / SQL Server / Elasticsearch / Redis（個人開発） |
+| Infra / CI | Docker / Linux / Apache / k6 / GitHub Actions（個人開発） |
 | 個人開発・学習 | Go |
 
 ## Featured Projects
@@ -36,9 +36,10 @@ ai-slack-bot と同じ機能を Go で再実装したもの。
 
 ## 得意なこと
 
-- Laravel を中心とした Web アプリケーション・REST API 開発
-- Repository / Service / UseCase による責務分離
-- SQL チューニング、既存システムの解析・リプレイス
+- PHP による Web アプリケーション・API 開発
+- 稼働中システムの保守改修・リプレイス（既存コードの解析と動作検証）
+- ユニットテスト・試験項目書による品質確保
+- パフォーマンス改善・性能検証
 - 生成AIを活用した設計・レビュー・ドキュメント作成
 
 <!-- LEARNING_STATS_START -->
